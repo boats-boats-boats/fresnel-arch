@@ -2,6 +2,10 @@
 
 **Ultra-Thin (`<3"`) Hardtop-Integrated Micro-Fresnel Solar Thermal Concentrator & High-Temperature (`>100°C`) Marine Battery for Dehumidification, Desalination & Sanitization**
 
+![FresnelArch Beneteau 40 Hardtop Dual-Mode Sliding PV Shutter](images/fresnel-arch-hardtop-dualmode.png)
+
+![FresnelArch Exact 73 mm Optical Ray-Trace & Cross-Section](images/fresnel-arch-raytrace-73mm.png)
+
 `fresnel-arch` (**FresnelArch**) is an optical, thermal, and marine integration project focused on fitting a **`<3.0 inch` (`<75 mm`) thick concentrating solar thermal collector** flush into a yacht hardtop bimini or dodger to heat a non-pressurized heat-transfer fluid to **`110°C–175°C`** and charge a compact **high-temperature phase-change thermal battery (`118°C` Erythritol / `130°C` HDPE)**.
 
 ---
